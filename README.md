@@ -27,10 +27,19 @@ Does an action-conditioned JEPA learn a faithful map of its environment, and wha
 |---|---|
 | [**RadAssist**](https://github.com/JamesBrownVC/RadAssist) · [model](https://huggingface.co/cyprien124/radassist) | GRPO + LoRA fine-tune of Mistral 7B on a single 16 GB T4, rewarded by a five-criterion LLM judge. Turns free-text radiology reports into structured tumor-response data (RECIST 1.1) inside a LangGraph pipeline. The paper's clinical deployment. |
 | [**Telos**](https://github.com/cyprienoudart/telos) | Agent that scopes a software project from one instruction, then builds it. Hackathon project (HackEurope 2026), later the paper's software-scoping deployment. |
-| [**MathCam**](https://github.com/cyprienoudart/MathCam) | iOS math solver (SwiftUI + FastAPI) built on SymPy; a working branch compares it with a local Qwen2-Math 7B on a 32-problem benchmark. |
 | [**OCR Word-Search Solver**](https://github.com/cyprienoudart/OCR-Word-Search-Solver) | EPITA team project in C, no ML library. I wrote the grid solver, the 784-128-62 character-recognition network, and a backpropagation trainer checked on XOR. |
+
+## Community
+
+I founded and lead [**Google Developer Group EPITA**](https://github.com/GDG-EPITA), the student developer community of my school: workshops, talks and hackathons with partners such as Google, Mistral AI and Cerebras.
 
 ## Elsewhere
 
 - **ChainPilot** (Nov 2025 to Apr 2026, stopped): co-founder and CTO. I built the policy engine that authorized payments made by AI agents, and the adversarial suite that checked it against its specification.
-- **Google Developer Group EPITA**: I founded the chapter and lead it.
+
+## GitHub stats
+
+<p>
+  <img src="https://github-readme-stats-cyprien.vercel.app/api?username=cyprienoudart&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats-cyprien.vercel.app/api/top-langs?username=cyprienoudart&layout=compact&count_private=true&langs_count=8&hide=plpgsql,html&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+</p>

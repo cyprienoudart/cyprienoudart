@@ -27,15 +27,17 @@ Does an action-conditioned JEPA learn a faithful map of its environment, and wha
 |---|---|
 | [**RadAssist**](https://github.com/JamesBrownVC/RadAssist) · [model](https://huggingface.co/cyprien124/radassist) | GRPO + LoRA fine-tune of Mistral 7B on a single 16 GB T4, rewarded by a five-criterion LLM judge. Turns free-text radiology reports into structured tumor-response data (RECIST 1.1) inside a LangGraph pipeline. The paper's clinical deployment. |
 | [**Telos**](https://github.com/cyprienoudart/telos) | Agent that scopes a software project from one instruction, then builds it. Hackathon project (HackEurope 2026), later the paper's software-scoping deployment. |
-| [**OCR Word-Search Solver**](https://github.com/cyprienoudart/OCR-Word-Search-Solver) | EPITA team project in C, no ML library. I wrote the grid solver, the 784-128-62 character-recognition network, and a backpropagation trainer checked on XOR. |
+| [**ChainPilot**](https://www.chainpilot.pro/) | Nov 2025 to Apr 2026, stopped. Co-founder and CTO. I built the policy engine that authorized payments made by AI agents, and the adversarial suite that checked it for specification compliance. |
+| [**FlowInn**](https://flowinn-site.vercel.app/) | CTO since August 2026. An app for independent hotels: guests book direct, then ask and order during their stay in their own language. Next.js, Supabase, Stripe and a native SwiftUI iOS app. |
+
+Smaller projects:
+
+- [**MathCam**](https://github.com/cyprienoudart/MathCam): iOS math solver (SwiftUI + FastAPI) built on SymPy; a working branch compares it with a local Qwen2-Math 7B on a 32-problem benchmark.
+- [**OCR Word-Search Solver**](https://github.com/cyprienoudart/OCR-Word-Search-Solver): EPITA team project in C, no ML library. I wrote the grid solver, the 784-128-62 character-recognition network, and a backpropagation trainer checked on XOR.
 
 ## Community
 
 I founded and lead [**Google Developer Group EPITA**](https://github.com/GDG-EPITA), the student developer community of my school: workshops, talks and hackathons with partners such as Google, Mistral AI and Cerebras.
-
-## Elsewhere
-
-- **ChainPilot** (Nov 2025 to Apr 2026, stopped): co-founder and CTO. I built the policy engine that authorized payments made by AI agents, and the adversarial suite that checked it against its specification.
 
 ## GitHub stats
 

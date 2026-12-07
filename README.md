@@ -27,9 +27,8 @@ Does an action-conditioned JEPA learn a faithful map of its environment, and wha
 |---|---|
 | [**RadAssist**](https://github.com/JamesBrownVC/RadAssist) · [model](https://huggingface.co/cyprien124/radassist) | GRPO + LoRA fine-tune of Mistral 7B on a single 16 GB T4, rewarded by a five-criterion LLM judge. Turns free-text radiology reports into structured tumor-response data (RECIST 1.1) inside a LangGraph pipeline. The paper's clinical deployment. |
 | [**Telos**](https://github.com/cyprienoudart/telos) | Agent that scopes a software project from one instruction, then builds it. Hackathon project (HackEurope 2026), later the paper's software-scoping deployment. |
-| [**MathCam**](https://github.com/cyprienoudart/MathCam) | iOS app that solves a photographed equation, with a 32-problem benchmark pitting SymPy against a local Qwen2-Math 7B. |
-| [**OCR Word-Search Solver**](https://github.com/cyprienoudart/OCR-Word-Search-Solver) | EPITA team project in C. I wrote the grid solver and the character-recognition network: a 784-128-62 MLP with backpropagation, no ML library. |
-| [**English-Korean translator**](https://github.com/cyprienoudart/english-korean-translator) | Seq2seq GRU encoder-decoder with attention (TensorFlow), served through Flask. |
+| [**MathCam**](https://github.com/cyprienoudart/MathCam) | iOS math solver (SwiftUI + FastAPI) built on SymPy; a working branch compares it with a local Qwen2-Math 7B on a 32-problem benchmark. |
+| [**OCR Word-Search Solver**](https://github.com/cyprienoudart/OCR-Word-Search-Solver) | EPITA team project in C, no ML library. I wrote the grid solver, the 784-128-62 character-recognition network, and a backpropagation trainer checked on XOR. |
 
 ## Elsewhere
 

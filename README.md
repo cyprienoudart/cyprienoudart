@@ -1,4 +1,4 @@
-# Cyprien Oudart
+# Cyprien Oudart 
 
 Third-year computer engineering student at [EPITA](https://www.epita.fr/) (Paris, master's-level program, class of 2029). I work on **evaluating LLMs and the agents built on them**, and I have started working on **world models**.
 
